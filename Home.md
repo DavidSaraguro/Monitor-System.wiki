@@ -53,3 +53,15 @@ Luego de establecer los diagramas de clases para el cliente, se muestran los dia
 
 ![SecuenRRU](https://user-images.githubusercontent.com/106417463/171279349-3ba4c245-e5e0-41f9-acb4-3b56b2a1000d.png)
 
+Finalmente, se muestra el diagrama de flujo de toda la información recopilada en el cliente que se envía hacia el servidor mediante el protocolo http:
+
+![Client](https://user-images.githubusercontent.com/106417463/172427099-421d72e3-afdf-4e9f-b807-87f26d900603.png)
+
+Ahora, se muestran cada una de las clases que componen la arquitectura del servidor. Primero se implementa la clase REST Server por medio de la cual el cliente se conecta para el envío de la información. Luego, dicha información llega al Server Engine, que es la unidad de procesamiento principal del sistema de monitoreo, encargada de asignarle un formato y validarla. Ésta clase se conecta con la clase Alarms en caso de que existan fallas, y con la clase Storage Controller para configurar y gestionar el almacenamiento de estas alertas y enviar una notificación al usuario mediante la clase Notification Manager. Además, se conecta con la clase Storage Controller, que es el componente principal encargado del almacenamiento, tanto de los datos del estado de las radiobases como los datos de las alarmas. Luego, se conecta con la clase DBManager que es la encargada de establecer el tipo de base de datos que se va a utilizar para almacenar la información.
+
+![Server](https://user-images.githubusercontent.com/106417463/172430475-027da2ed-b674-4c79-84a2-6af80fc36ac2.png)
+
+Finalmente, el siguiente diagrama muestra el flujo de la información en el server:
+
+![SecuenServer](https://user-images.githubusercontent.com/106417463/172431719-f76fcd79-d987-41d3-9258-9a4751c3c36b.png)
+
