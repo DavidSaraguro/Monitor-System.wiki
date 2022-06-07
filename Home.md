@@ -63,5 +63,6 @@ Ahora, se muestran cada una de las clases que componen la arquitectura del servi
 
 Finalmente, el siguiente diagrama muestra el flujo de la información en el server:
 
-![SecuenServer](https://user-images.githubusercontent.com/106417463/172431719-f76fcd79-d987-41d3-9258-9a4751c3c36b.png)
+![SecuenServer](https://user-images.githubusercontent.com/106417463/172433933-93e67c21-33d6-442a-8ef5-82d4f62d3045.png)
+
 
