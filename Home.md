@@ -31,7 +31,7 @@ Luego de establecer los diagramas de clases para el cliente, se muestran los dia
 
 -Diagrama de flujo correspondiente al SFV (Panel).
 
-<img width="649" alt="SecuenPanel" src="https://user-images.githubusercontent.com/106417463/171275221-84bba227-9e7d-4d27-8c35-8aae1acbbc9a.PNG">
+![SecuenPanel](https://user-images.githubusercontent.com/106417463/174108901-a71e758e-bfd9-4117-9a34-6f5947a60f70.png)
 
 -Diagrama de flujo correspondiente al SFV (Batería).
 
