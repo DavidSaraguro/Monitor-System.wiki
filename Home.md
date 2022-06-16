@@ -35,11 +35,11 @@ Luego de establecer los diagramas de clases para el cliente, se muestran los dia
 
 -Diagrama de flujo correspondiente al SFV (Batería).
 
-<img width="653" alt="SecuenBateria" src="https://user-images.githubusercontent.com/106417463/171276397-a0cd85b0-4083-4662-9562-125bfd380c2b.PNG">
+![SecuenBateria](https://user-images.githubusercontent.com/106417463/174117865-c3cc24e1-5d38-4337-bb92-4345344e891b.png)
 
 -Diagrama de flujo correspondiente al SFV (Controlador).
 
-<img width="650" alt="SecuenControl" src="https://user-images.githubusercontent.com/106417463/171276427-9ad8e7df-30d5-49a2-95e0-624d97a07d99.PNG">
+![SecuenControl](https://user-images.githubusercontent.com/106417463/174117934-9cf678c4-d836-41e8-a6e4-e8930ab78515.png)
 
 -Diagrama de flujo correspondiente a la RB (DCDU).
 
